@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Lost & Found Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="login-container" id="loginContainer">
+
+    <h1>Campus Lost & Found Portal</h1>
+
+    <input type="text" id="name" placeholder="Enter Name">
+
+    <input type="text" id="department" placeholder="Department">
+
+    <input type="text" id="contact" placeholder="Contact Number">
+
+    <button onclick="login()">
+      Login
+    </button>
+
+  </div>
+
+  <div class="app-container" id="appContainer">
+
+    <div class="top-bar">
+
+      <h2>Campus Lost & Found Portal</h2>
+
+      <button class="logout-btn" onclick="logout()">
+        Logout
+      </button>
+
+    </div>
+
+    <div class="form-container">
+
+      <h3>Post Lost / Found Item</h3>
+
+      <input type="text"
+             id="itemName"
+             placeholder="Item Name">
+
+      <textarea id="itemDescription"
+                placeholder="Item Description"></textarea>
+
+      <input type="text"
+             id="itemLocation"
+             placeholder="Location">
+
+      <input type="text"
+             id="itemImage"
+             placeholder="Paste Image URL">
+
+      <select id="itemStatus">
+
+        <option value="Lost">
+          Lost
+        </option>
+
+        <option value="Found">
+          Found
+        </option>
+
+      </select>
+
+      <button onclick="addItem()">
+        Post Item
+      </button>
+
+    </div>
+
+    <div class="search-box">
+
+      <input type="text"
+             id="searchInput"
+             placeholder="Search items..."
+             onkeyup="searchItems()">
+
+    </div>
+
+    <div class="items-container"
+         id="itemsContainer">
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
